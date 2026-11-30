@@ -78,11 +78,12 @@ window.PORTFOLIO = {
 
   /* ---------- Skills (countable:false = not counted in the "technical skills" number) ---------- */
   skills: [
-    { group: "Languages", icon: "code", items: ["C#", "JavaScript", "PHP", "SQL", "HTML5", "CSS3"] },
+    { group: "Languages", icon: "code", items: ["C#", "JavaScript", "T-SQL", "PHP", "HTML5", "CSS3"] },
     { group: "Frontend", icon: "layout", items: ["React.js", "Angular", "jQuery", "Bootstrap", "Responsive design"] },
-    { group: "Backend", icon: "server", items: ["ASP.NET", ".NET Core", "ASP.NET Web Forms", "ASP.NET Web API", "Node.js", "REST APIs"] },
-    { group: "Databases", icon: "database", items: ["SQL", "MySQL", "Database design"] },
-    { group: "Cloud & Deployment", icon: "cloud", items: ["Microsoft Azure", "IIS"] },
+    { group: "Backend", icon: "server", items: ["ASP.NET Core", ".NET Core", "C#", "ASP.NET Web API", "ASP.NET Web Forms", "Entity Framework Core", "LINQ", "REST APIs", "JWT authentication", "Node.js"] },
+    { group: "Databases", icon: "database", items: ["SQL Server", "T-SQL & stored procedures", "MySQL", "Database design"] },
+    { group: "Cloud & Deployment", icon: "cloud", items: ["Microsoft Azure", "IIS", "Git"] },
+    { group: "Engineering Practices", icon: "boxes", items: ["SOLID principles", "Design patterns", "Repository pattern", "Dependency Injection", "Clean code", "Agile / Scrum"] },
     { group: "IT Support", icon: "wrench", countable: false, items: ["Application troubleshooting", "Computer & systems management", "Office IT support", "Microsoft Office Suite"] },
     { group: "Professional", icon: "users", countable: false, items: ["Agile teamwork", "Requirement gathering", "Debugging & problem solving", "On-time delivery"] }
   ],
@@ -102,11 +103,13 @@ window.PORTFOLIO = {
       ],
       responsibilities: [
         "Design and develop scalable web applications using C#, ASP.NET, .NET Core and Web Forms, alongside React and Angular.",
-        "Build and integrate REST and Web APIs; manage application deployments on Microsoft Azure and IIS.",
+        "Build and integrate REST and Web APIs with JWT-based authentication; manage application deployments on Microsoft Azure and IIS.",
+        "Write data-access layers with Entity Framework Core and LINQ over SQL Server, including T-SQL queries and stored procedures.",
+        "Apply SOLID principles and design patterns such as Repository and Dependency Injection, using Git for version control.",
         "Design responsive, customer-facing websites using HTML, CSS, Bootstrap and React.",
         "Work with cross-functional teams in an agile environment to gather requirements, debug complex issues and ship on schedule."
       ],
-      tech: ["C#", "ASP.NET", ".NET Core", "Web Forms", "Web API", "React", "Angular", "Bootstrap", "Azure", "IIS"]
+      tech: ["C#", "ASP.NET Core", "Entity Framework Core", "LINQ", "SQL Server", "Web API", "JWT", "React", "Angular", "Git", "Azure", "IIS"]
     },
     {
       role: "Computer Operator",
