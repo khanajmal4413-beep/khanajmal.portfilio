@@ -210,7 +210,7 @@ window.PORTFOLIO = {
      (enter khanajmal4413@gmail.com), then paste it below.
      Until a key is added, the form opens the visitor's email app instead. */
   contact: {
-    web3formsKey: "",                 // TODO: paste your Web3Forms access key here
+    web3formsKey: "c9ad2982-8793-43ed-8145-807da1aeccde",
     subjectPrefix: "Portfolio enquiry"
   }
 };
