@@ -128,9 +128,9 @@ window.PORTFOLIO = {
     }
   ],
 
-  /* ---------- Education (newest first) ---------- */
+  /* ---------- Education (newest first). For a GPA, set result: "2.85" and outOf: 4 ---------- */
   education: [
-    { degree: "BS Computer Science", school: "University of Swat", location: "Swat, Pakistan", start: "2018", end: "2022", result: "71.87%", note: "Graduated December 2022" },
+    { degree: "BS Computer Science", school: "University of Swat", location: "Swat, Pakistan", start: "2018", end: "2022", result: "2.85", outOf: 4, note: "" },
     { degree: "Intermediate (Pre-Engineering)", school: "Govt. Post Graduate Jahanzeb College", location: "Mingora, Swat", start: "2015", end: "2017", result: "61.63%", note: "" },
     { degree: "Matriculation (SSC)", school: "Abdali Public School and College", location: "Matta, Swat", start: "2013", end: "2015", result: "81.90%", note: "" }
   ],

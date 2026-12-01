@@ -128,7 +128,7 @@
       "</div>" +
       '<div class="visual" data-tilt>' +
         '<div class="frame" aria-hidden="true"></div>' +
-        '<div class="photo"><picture><source srcset="' + esc(P.photo) + '" type="image/webp"><img src="' + esc(P.photoFallback) + '" alt="' + esc(P.photoAlt) + '" width="640" height="800" fetchpriority="high"></picture></div>' +
+        '<div class="photo"><picture><source srcset="' + esc(P.photo) + '" type="image/webp"><img src="' + esc(P.photoFallback) + '" alt="' + esc(P.photoAlt) + '" width="900" height="1200" fetchpriority="high"></picture></div>' +
         '<div class="float stat-float" aria-hidden="true"><strong>' + years + '+</strong><span>years of<br>experience</span></div>' +
         '<div class="float code" aria-hidden="true"><div class="code-bar"><i></i><i></i><i></i><span>Developer.cs</span></div><pre id="codeOut"></pre></div>' +
       "</div>" +
@@ -219,11 +219,16 @@
   /* ---------- Education ---------- */
   $("#education").innerHTML = '<div class="container">' + head("education", "Education", "Academic background", "") +
     '<ol class="timeline" data-timeline><span class="tl-fill" aria-hidden="true"></span>' + C.education.map(function (e) {
-      var pct = parseFloat(e.result);
+      var val = parseFloat(e.result), gpa = !!e.outOf;
+      var pct = gpa ? val / e.outOf * 100 : val;
+      var label = gpa ? val.toFixed(2) + " / " + Number(e.outOf).toFixed(2) : e.result;
+      var score = gpa
+        ? '<strong>' + esc(label) + "</strong><span>CGPA · " + esc(e.start) + " – " + esc(e.end) + "</span>"
+        : '<strong data-count="' + (isNaN(val) ? 0 : val) + '" data-dec="2">' + esc(e.result) + "</strong><span>" + esc(e.start) + " – " + esc(e.end) + "</span>";
       return '<li class="tl-item rv"><span class="tl-node" aria-hidden="true"></span><article class="card edu spot">' +
-        "<h3>" + esc(e.degree) + '</h3><div class="edu-score"><strong data-count="' + (isNaN(pct) ? 0 : pct) + '" data-dec="2">' + esc(e.result) + "</strong><span>" + esc(e.start) + " – " + esc(e.end) + "</span></div>" +
+        "<h3>" + esc(e.degree) + '</h3><div class="edu-score">' + score + "</div>" +
         '<div class="edu-school">' + esc(e.school) + '</div><div class="edu-meta">' + esc(e.location) + (e.note ? " · " + esc(e.note) : "") + "</div>" +
-        (isNaN(pct) ? "" : '<div class="meter" role="img" aria-label="Result ' + esc(e.result) + '"><i style="--w:' + pct / 100 + '"></i></div>') +
+        (isNaN(pct) ? "" : '<div class="meter" role="img" aria-label="Result ' + esc(label) + '"><i style="--w:' + pct / 100 + '"></i></div>') +
         "</article></li>";
     }).join("") + "</ol>" +
     '<h3 class="sub rv" style="margin-top:44px">' + ic("globe") + 'Languages</h3><div class="langs">' + P.languages.map(function (l, i) {
