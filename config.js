@@ -44,7 +44,7 @@ window.PORTFOLIO = {
 
     about: [
       "I'm a full-stack software developer from Swat, Pakistan, now based in Islamabad. Since June 2023 I've been a Software Developer at Infigo Solutions, where I design, build and deploy web applications used in real business operations.",
-      "I'm comfortable across the full development lifecycle — designing databases, building REST and Web APIs, and delivering responsive front-ends. I've contributed core modules to BHA ERP, a large enterprise resource planning system, and built and supported IRM OSCAR, a restaurant management system."
+      "I'm comfortable across the full development lifecycle — designing databases, building REST and Web APIs, and delivering responsive front-ends. I've contributed core modules to BHA ERP, a large enterprise resource planning system, and built IRM OSCAR, an employee management system, and RMS, a restaurant management system."
     ],
     objective:
       "To bring proven full-stack expertise to a forward-thinking software team — locally, remotely or internationally — and keep growing as an engineer on systems that matter to the business.",
@@ -99,7 +99,8 @@ window.PORTFOLIO = {
       summary: "Full-stack development of enterprise ERP and web systems.",
       highlights: [
         "Contributed core modules to BHA ERP, a large-scale enterprise resource planning system used in day-to-day business operations.",
-        "Built and supported IRM OSCAR, a restaurant management system covering order management, billing and reporting."
+        "Built IRM OSCAR, an ASP.NET Web Forms employee management system covering assessments, attendance and leave.",
+        "Developed RMS, an ERP-based restaurant management system covering order management, billing, inventory and reporting."
       ],
       responsibilities: [
         "Design and develop scalable web applications using C#, ASP.NET, .NET Core and Web Forms, alongside React and Angular.",
@@ -156,14 +157,28 @@ window.PORTFOLIO = {
     },
     {
       id: "irm-oscar",
-      title: "IRM OSCAR — Restaurant Management",
+      title: "IRM OSCAR — Employee Management",
       category: "Enterprise ERP",
       featured: true,
-      summary: "End-to-end ERP module handling restaurant order processing, billing and reporting.",
-      role: "Software Developer — built and supported",
+      summary: "ASP.NET Web Forms system for employee testing and assessment, attendance tracking and leave management.",
+      role: "Software Developer",
       company: "Infigo Solutions",
-      features: ["Order management", "Billing", "Reporting"],
-      tech: [],          // TODO
+      features: ["Employee testing & assessment", "Attendance tracking", "Leave management"],
+      tech: ["ASP.NET Web Forms"],
+      image: "", art: "erp",
+      liveUrl: "", repoUrl: "", confidential: true,
+      challenge: "", solution: "", outcome: ""
+    },
+    {
+      id: "rms",
+      title: "RMS — Restaurant Management System",
+      category: "Enterprise ERP",
+      featured: true,
+      summary: "ERP-based restaurant management system covering order management, billing, inventory and reporting.",
+      role: "Software Developer",
+      company: "Infigo Solutions",
+      features: ["Order management", "Billing", "Inventory", "Reporting"],
+      tech: [],          // TODO: add the exact technologies used on this project
       image: "", art: "pos",
       liveUrl: "", repoUrl: "", confidential: true,
       challenge: "", solution: "", outcome: ""
